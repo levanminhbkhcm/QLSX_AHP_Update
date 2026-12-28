@@ -1,9 +1,9 @@
 {
-  "version": "2.2.11",
-  "downloadUrl": "https://github.com/levanminhbkhcm/QLSX_AHP_Update/releases/latest/download/QUANLYSANXUAT_AHP.zip",
-  "releasePageUrl": "https://github.com/levanminhbkhcm/QLSX_AHP_Update/releases/latest",
+  "version": "2.2.11.9",
+  "downloadUrl": "https://github.com/levanminhbkhcm/QLSX_AHP_Update/releases/download/v2.2.11.9/QUANLYSANXUAT_AHP.zip",
+  "releasePageUrl": "https://github.com/levanminhbkhcm/QLSX_AHP_Update/releases/tag/v2.2.11.9",
   "assetName": "QUANLYSANXUAT_AHP.zip",
   "installerType": "zip",
-  "releaseName": "QUAN LY SAN XUAT AHP 1.0.1",
-  "releaseNotes": "Cap nhat phan mem."
+  "releaseName": "AHP Server 2.2.11.9",
+  "releaseNotes": "Giữ quy trình và mã QR khi đăng xuất. Hàng vào lúc chưa đăng nhập sẽ để trống người vận hành.\n\nTrước khi cài, kiểm tra AHP_MQTT_USERNAME và AHP_MQTT_PASSWORD nếu MQTT yêu cầu đăng nhập. Cập nhật ONLINE 1.21.17 và Gateway tương thích nếu sử dụng. Lần chạy đầu cần quyền ALTER nếu cột createdBy chưa cho phép NULL."
 }
